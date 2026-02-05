@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>💖 Valentine Surprise 💖</title>
+
+<style>
+body {
+  background: linear-gradient(#ff9a9e, #fad0c4);
+  text-align: center;
+  font-family: Arial, sans-serif;
+  margin-top: 120px;
+}
+
+h1 {
+  font-size: 32px;
+}
+
+button {
+  font-size: 22px;
+  padding: 12px 35px;
+  margin: 15px;
+  border-radius: 30px;
+  border: none;
+  cursor: pointer;
+}
+
+#yes {
+  background-color: #28a745;
+  color: white;
+}
+
+#no {
+  background-color: #dc3545;
+  color: white;
+}
+
+#message {
+  margin-top: 30px;
+  font-size: 22px;
+  color: #5a0f2e;
+}
+</style>
+</head>
+
+<body>
+
+<h1>💝 Will you be my Valentine? 💝</h1>
+
+<button id="yes" onclick="yesClick()">YES ❤️</button>
+<button id="no" onclick="noClick()">NO 💔</button>
+
+<p id="message"></p>
+
+<script>
+let messages = [
+  "Are you sure? 🥺",
+  "Think again… my heart is involved ❤️",
+  "I made this just for you 🌸",
+  "NO is broken 😌 Try YES",
+  "Okay now you're just teasing 😤",
+  "Last warning… I’m blushing 🙈"
+];
+
+let count = 0;
+
+function noClick() {
+  document.getElementById("message").innerHTML =
+    messages[count % messages.length];
+  count++;
+}
+
+function yesClick() {
+  document.body.innerHTML =
+    "<h1>YAYYYY!! 🥳❤️</h1>" +
+    "<p style='font-size:24px;'>You just made my day 💐<br>Happy Valentine 💖</p>";
+}
+</script>
+
+</body>
+</html>
